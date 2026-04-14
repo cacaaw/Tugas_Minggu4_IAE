@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aplikasi Cuaca Sederhana</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;700&family=Syne:wght@700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="/styles.css" />
+  </head>
+  <body>
+    <div class="bg-orb orb-a"></div>
+    <div class="bg-orb orb-b"></div>
+
+    <main class="container">
+      <section class="hero">
+        <p class="badge">Monolith + Public API</p>
+        <h1>Aplikasi Cuaca Sederhana</h1>
+        <p class="subtitle">
+          Cari cuaca kota favoritmu secara real-time menggunakan Open-Meteo API.
+        </p>
+
+        <form id="weatherForm" class="weather-form">
+          <label for="cityInput">Nama Kota</label>
+          <div class="field-group">
+            <input
+              id="cityInput"
+              name="city"
+              type="text"
+              placeholder="Contoh: Bandung"
+              required
+            />
+            <button type="submit">Cek Cuaca Kota</button>
+          </div>
+          <div class="quick-actions">
+            <button id="locateBtn" type="button" class="ghost-btn">Gunakan Lokasi Saya</button>
+            <span class="action-note">Izinkan akses lokasi di browser untuk fitur ini.</span>
+          </div>
+        </form>
+      </section>
+
+      <section id="result" class="result result-hidden" aria-live="polite"></section>
+    </main>
+
+    <script src="/app.js"></script>
+  </body>
+</html>

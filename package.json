@@ -1,0 +1,20 @@
+{
+  "name": "aplikasi-cuaca-sederhana",
+  "version": "1.0.0",
+  "description": "Monolith web app sederhana untuk cek cuaca menggunakan public API Open-Meteo",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "keywords": [
+    "weather",
+    "open-meteo",
+    "express"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "express": "^4.19.2"
+  }
+}
